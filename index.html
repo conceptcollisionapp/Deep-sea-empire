@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Sea Empire</title>
+<meta name="description" content="Deep Sea Empire — an atmospheric idle clicker. Build an underwater empire from the sunlit shallows to the hadal trenches.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="ocean"></canvas>
+<div id="vignette"></div>
+
+<div id="app">
+  <header id="topbar">
+    <div id="logo">
+      <h1>DEEP SEA <span>EMPIRE</span></h1>
+      <div id="depth-meter" title="Deepest zone reached">⚓ 0 m</div>
+    </div>
+    <div id="currencies"></div>
+    <div id="topbar-btns">
+      <button id="mute-btn" class="icon-btn" title="Toggle sound">🔊</button>
+      <button id="save-btn" class="icon-btn" title="Save game">💾</button>
+      <button id="wipe-btn" class="icon-btn" title="Hard reset (wipe save)">🗑️</button>
+    </div>
+  </header>
+
+  <main>
+    <aside id="left">
+      <div id="habitat-wrap">
+        <div id="habitat" title="Harvest bubbles!">
+          <div class="dome-glass"></div>
+          <div class="dome-core"></div>
+          <div class="dome-light"></div>
+          <div class="dome-base"></div>
+        </div>
+        <div id="click-float"></div>
+      </div>
+      <div id="click-info"></div>
+      <div id="stats" class="panel"></div>
+    </aside>
+
+    <section id="content" class="panel">
+      <nav id="tabs"></nav>
+      <div id="tab-content"></div>
+    </section>
+  </main>
+
+  <div id="toasts"></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/game.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
